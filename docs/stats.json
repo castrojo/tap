@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:16:19.658459949Z",
+  "generated_at": "2026-12-12T00:15:33.216125208Z",
   "tap_name": "castrojo/tap",
   "tap_url": "https://github.com/castrojo/tap",
   "summary": {
@@ -37,7 +37,7 @@
       "source_repo": "quarto-cli",
       "is_stale": false,
       "freshness_known": false,
-      "last_updated": "2026-12-10"
+      "last_updated": "2026-12-11"
     },
     {
       "name": "quarto-linux",
@@ -53,7 +53,7 @@
       "source_repo": "quarto-cli",
       "is_stale": false,
       "freshness_known": false,
-      "last_updated": "2026-12-10"
+      "last_updated": "2026-12-11"
     },
     {
       "name": "rancher-desktop-linux",
@@ -69,7 +69,7 @@
       "source_repo": "rancher-desktop",
       "is_stale": false,
       "freshness_known": false,
-      "last_updated": "2026-12-10"
+      "last_updated": "2026-12-11"
     },
     {
       "name": "sublime-text-linux",
@@ -83,83 +83,83 @@
       "file_path": "Casks/sublime-text-linux.rb",
       "is_stale": false,
       "freshness_known": false,
-      "last_updated": "2026-12-10"
+      "last_updated": "2026-12-11"
     }
   ],
   "os_stats": [
     {
       "window": "30d",
-      "start_date": "2026-11-10",
-      "end_date": "2026-12-10",
-      "total_count": 25477462,
+      "start_date": "2026-11-11",
+      "end_date": "2026-12-11",
+      "total_count": 25659829,
       "items": [
         {
           "rank": 1,
           "os_version": "macOS Tahoe (26)",
-          "count": "7,361,410",
-          "percent": "28.89",
+          "count": "7,371,320",
+          "percent": "28.73",
           "bar_width": 100
         },
         {
           "rank": 2,
           "os_version": "macOS Golden Gate (27)",
-          "count": "6,736,460",
-          "percent": "26.44",
-          "bar_width": 91
+          "count": "6,820,486",
+          "percent": "26.58",
+          "bar_width": 92
         },
         {
           "rank": 3,
           "os_version": "macOS Sequoia (15)",
-          "count": "2,649,680",
+          "count": "2,669,889",
           "percent": "10.40",
-          "bar_width": 35
+          "bar_width": 36
         },
         {
           "rank": 4,
           "os_version": "Ubuntu 24.04 LTS",
-          "count": "2,259,028",
-          "percent": "8.87",
+          "count": "2,229,784",
+          "percent": "8.69",
           "bar_width": 30
         },
         {
           "rank": 5,
           "os_version": "Ubuntu 26.04 LTS",
-          "count": "1,981,659",
-          "percent": "7.78",
-          "bar_width": 26
+          "count": "2,016,741",
+          "percent": "7.86",
+          "bar_width": 27
         },
         {
           "rank": 6,
           "os_version": "Bazzite",
-          "count": "962,343",
+          "count": "970,369",
           "percent": "3.78",
           "bar_width": 13
         },
         {
           "rank": 7,
           "os_version": "Ubuntu 22.04 LTS",
-          "count": "687,747",
-          "percent": "2.70",
+          "count": "715,274",
+          "percent": "2.79",
           "bar_width": 9
         },
         {
           "rank": 8,
           "os_version": "macOS Sonoma (14)",
-          "count": "344,198",
+          "count": "346,928",
           "percent": "1.35",
           "bar_width": 4
         },
         {
           "rank": 9,
           "os_version": "Bluefin",
-          "count": "270,299",
-          "percent": "1.06",
+          "count": "276,659",
+          "percent": "1.08",
           "bar_width": 3
         },
         {
           "rank": 10,
           "os_version": "macOS Ventura (13)",
-          "count": "263,780",
+          "count": "266,556",
           "percent": "1.04",
           "bar_width": 3
         }
@@ -167,77 +167,77 @@
     },
     {
       "window": "90d",
-      "start_date": "2026-09-11",
-      "end_date": "2026-12-10",
-      "total_count": 66664923,
+      "start_date": "2026-09-12",
+      "end_date": "2026-12-11",
+      "total_count": 67571967,
       "items": [
         {
           "rank": 1,
           "os_version": "macOS Tahoe (26)",
-          "count": "20,914,605",
-          "percent": "31.37",
+          "count": "21,130,552",
+          "percent": "31.27",
           "bar_width": 100
         },
         {
           "rank": 2,
           "os_version": "macOS Golden Gate (27)",
-          "count": "15,076,366",
-          "percent": "22.62",
+          "count": "15,350,749",
+          "percent": "22.72",
           "bar_width": 72
         },
         {
           "rank": 3,
           "os_version": "macOS Sequoia (15)",
-          "count": "8,305,717",
-          "percent": "12.46",
+          "count": "8,377,320",
+          "percent": "12.40",
           "bar_width": 39
         },
         {
           "rank": 4,
           "os_version": "Ubuntu 24.04 LTS",
-          "count": "7,839,641",
-          "percent": "11.76",
+          "count": "7,905,642",
+          "percent": "11.70",
           "bar_width": 37
         },
         {
           "rank": 5,
           "os_version": "Ubuntu 26.04 LTS",
-          "count": "3,206,294",
-          "percent": "4.81",
+          "count": "3,298,030",
+          "percent": "4.88",
           "bar_width": 15
         },
         {
           "rank": 6,
           "os_version": "Bazzite",
-          "count": "1,882,958",
-          "percent": "2.82",
-          "bar_width": 8
+          "count": "1,920,065",
+          "percent": "2.84",
+          "bar_width": 9
         },
         {
           "rank": 7,
           "os_version": "Ubuntu 22.04 LTS",
-          "count": "1,608,705",
-          "percent": "2.41",
+          "count": "1,654,350",
+          "percent": "2.45",
           "bar_width": 7
         },
         {
           "rank": 8,
           "os_version": "macOS Sonoma (14)",
-          "count": "1,151,837",
-          "percent": "1.73",
+          "count": "1,157,767",
+          "percent": "1.71",
           "bar_width": 5
         },
         {
           "rank": 9,
           "os_version": "macOS Ventura (13)",
-          "count": "717,456",
+          "count": "728,001",
           "percent": "1.08",
           "bar_width": 3
         },
         {
           "rank": 10,
           "os_version": "Ubuntu 24.04 LTS [WSL]",
-          "count": "699,783",
+          "count": "710,099",
           "percent": "1.05",
           "bar_width": 3
         }
@@ -245,78 +245,78 @@
     },
     {
       "window": "365d",
-      "start_date": "2025-12-10",
-      "end_date": "2026-12-10",
-      "total_count": 280300677,
+      "start_date": "2025-12-11",
+      "end_date": "2026-12-11",
+      "total_count": 280593556,
       "items": [
         {
           "rank": 1,
           "os_version": "macOS Tahoe (26)",
-          "count": "104,073,566",
+          "count": "104,174,267",
           "percent": "37.13",
           "bar_width": 100
         },
         {
           "rank": 2,
           "os_version": "macOS Sequoia (15)",
-          "count": "56,346,242",
-          "percent": "20.10",
-          "bar_width": 54
+          "count": "56,191,255",
+          "percent": "20.03",
+          "bar_width": 53
         },
         {
           "rank": 3,
           "os_version": "Ubuntu 24.04 LTS",
-          "count": "37,004,574",
-          "percent": "13.20",
+          "count": "36,982,403",
+          "percent": "13.18",
           "bar_width": 35
         },
         {
           "rank": 4,
           "os_version": "macOS Sonoma (14)",
-          "count": "18,337,290",
-          "percent": "6.54",
+          "count": "18,265,863",
+          "percent": "6.51",
           "bar_width": 17
         },
         {
           "rank": 5,
           "os_version": "macOS Golden Gate (27)",
-          "count": "16,185,629",
-          "percent": "5.77",
+          "count": "16,461,582",
+          "percent": "5.87",
           "bar_width": 15
         },
         {
           "rank": 6,
           "os_version": "Ubuntu 22.04 LTS",
-          "count": "9,041,529",
+          "count": "9,058,926",
           "percent": "3.23",
           "bar_width": 8
         },
         {
           "rank": 7,
           "os_version": "Bazzite",
-          "count": "5,927,579",
-          "percent": "2.11",
+          "count": "5,956,621",
+          "percent": "2.12",
           "bar_width": 5
         },
         {
           "rank": 8,
           "os_version": "macOS Monterey (12)",
-          "count": "4,565,433",
+          "count": "4,561,967",
           "percent": "1.63",
           "bar_width": 4
         },
         {
           "rank": 9,
           "os_version": "Ubuntu 26.04 LTS",
-          "count": "4,333,384",
-          "percent": "1.55",
+          "count": "4,425,270",
+          "percent": "1.58",
           "bar_width": 4
         },
         {
           "rank": 10,
           "os_version": "macOS Ventura (13)",
-          "count": "4,306,559",
-          "percent": "1.54",
+          "count": "4,305,182",
+          "percent": "1.53",
           "bar_width": 4
         }
       ]
